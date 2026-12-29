@@ -1,0 +1,15 @@
+@inherits Chloroplast.Core.Rendering.ChloroplastTemplateBase<Chloroplast.Core.Rendering.RenderedContent>
+@if (Model.GetMeta("kind") == "home") {
+  @Raw(Model.Body)
+} else {
+  <article class="story">
+    <a class="back" href="@Href("/")">All posts</a>
+    <header>
+      <p class="eyebrow">@Model.GetMeta("topic")</p>
+      <h1>@Model.GetMeta("title")</h1>
+      <p class="byline">@Model.GetMeta("author") · <time datetime="@Model.GetMeta("published")">@Model.GetMeta("displayDate")</time></p>
+    </header>
+    <div class="prose">@Raw(Model.Body)</div>
+    <footer><a href="@Href("/")">All posts</a></footer>
+  </article>
+}

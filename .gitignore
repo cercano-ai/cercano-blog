@@ -1,0 +1,7 @@
+out/
+node_modules/
+.tools/
+.qa/
+.DS_Store
+.preview/
+/source/notes/

@@ -1,0 +1,12 @@
+title: Cercano Blog
+description: Notes on building Cercano, routing models, and running AI agents locally.
+baseUrl: https://cercano-ai.github.io/cercano-blog/
+defaultLocale: en
+supportedLocales:
+  - en
+cacheBusting:
+  enabled: true
+templates_folder: templates
+areas:
+  - source_folder: /content
+    output_folder: /
